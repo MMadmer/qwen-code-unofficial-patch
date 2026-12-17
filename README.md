@@ -38,3 +38,7 @@ Run it before deleting this folder: Qwen Code does not start while the variable 
 
 - Qwen Code Desktop on Windows.
 - A local OpenAI-compatible server of Quasar or Strata at `http://127.0.0.1:8091` (the speed panel reads another address from `STRATA_URL`).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
