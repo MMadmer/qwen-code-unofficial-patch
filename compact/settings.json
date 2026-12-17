@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "prepareAt": 0.7,
+  "prepareAtOnce": 0.8,
+  "prepareAfterIdleSeconds": 120,
+  "reprepareGrowth": 0.04,
+  "idleCompactAt": 0.7,
+  "idleCompactAfterSeconds": 600,
+  "quietSeconds": 3,
+  "maxLaterChars": 100000,
+  "maxToolResultChars": 2000,
+  "reprepareGrowthInTurn": 0.1
+}

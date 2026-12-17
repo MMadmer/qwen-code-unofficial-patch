@@ -1,0 +1,5 @@
+# Runtime state written by the mod
+compact/compact.log
+compact/proxy-*.json
+# Junction to the Node.js of the installed Qwen Code, made by install.ps1
+runtime/node

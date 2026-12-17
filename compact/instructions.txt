@@ -1,0 +1,8 @@
+[strata-compact rules v1]
+Follow these rules in addition to the format above.
+1. In all_user_messages, reproduce every message the user typed, oldest first, word for word and in its original language. Do not paraphrase, translate, merge or shorten them. When a message contains a long pasted block, such as a log, code or a file, keep the user's own words exactly and replace only the pasted block with a one-line description of it.
+2. In primary_request_and_intent, quote word for word every instruction, constraint, prohibition and preference that the user stated and that still applies, including those from early in the conversation.
+3. Keep exact identifiers: file paths, commands, flags, function and class names, versions, numbers and error messages.
+4. Record conclusions and decisions, not the process of reaching them. Leave out hesitation, restarts and filler from earlier reasoning, such as "Hmm", "OK" or "Let me reconsider".
+5. For each change, state what was changed, where, and whether it was verified, and by which test or check.
+6. If a task was interrupted, state exactly where it stopped and what remains.
